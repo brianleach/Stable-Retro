@@ -65,7 +65,7 @@ void Screen::paintGL() {
 	glLoadIdentity();
 	if (m_rotation) {
 		glTranslatef(0.5f, 0.5f, 0.f);
-		glRotatef(-90.f * m_rotation, 0.f, 0.f, 1.f);
+		glRotatef(90.f * m_rotation, 0.f, 0.f, 1.f);
 		glTranslatef(-0.5f, -0.5f, 0.f);
 	}
 	glMatrixMode(GL_MODELVIEW);

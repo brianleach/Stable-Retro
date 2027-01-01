@@ -536,11 +536,7 @@ bool Emulator::cbEnvironment(unsigned cmd, void* data) {
 	case RETRO_ENVIRONMENT_SET_ROTATION: {
 		const unsigned* rotation = reinterpret_cast<const unsigned*>(data);
 		if (rotation) {
-			unsigned raw = *rotation % 4;
-			if (s_loadedEmulator->m_core == "FBNeo") {
-				raw = (4 - raw) % 4;
-			}
-			s_loadedEmulator->m_rotation = static_cast<int>(raw);
+			s_loadedEmulator->m_rotation = static_cast<int>(*rotation % 4);
 		}
 		return true;
 	}
