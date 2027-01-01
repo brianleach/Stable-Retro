@@ -9,6 +9,7 @@
 * add experimental NES integrations for Contra, Mega Man 3 and Super Mario Bros. / Duck Hunt (USA)
 * extend the Mega Man and Mega Man 2 NES integrations with more RAM variables and a start state for each Robot Master stage
 * initialize unused save-state bytes for deterministic serialization and movie roundtrips
+* fix upside-down observations and rendering of vertical-screen FBNeo (Arcade) games
 
 ## 1.0.1
 
